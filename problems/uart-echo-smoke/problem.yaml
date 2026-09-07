@@ -1,0 +1,20 @@
+{
+  "id": "uart-echo-smoke",
+  "name": "UART Echo Smoke Test",
+  "top_module": "uart_echo_top",
+  "starter_dir": "starter",
+  "tests": {
+    "public": "public_tests.jsonl",
+    "hidden": "hidden_tests.jsonl"
+  },
+  "files": {
+    "allowed_extensions": [".v", ".sv", ".vh", ".svh", ".mem", ".coe", ".txt", ".md"]
+  },
+  "limits": {
+    "max_file_bytes": 2000000,
+    "max_archive_bytes": 20000000
+  },
+  "artifact_policy": {
+    "allow_bitstream_download": false
+  }
+}

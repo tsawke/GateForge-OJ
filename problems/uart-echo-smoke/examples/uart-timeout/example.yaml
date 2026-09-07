@@ -1,0 +1,5 @@
+id: uart-timeout
+name: UART timeout
+expected_verdict: UART_TIMEOUT
+recommended_mode: dry-run
+description: Simulates a programmed board that never returns a UART line.

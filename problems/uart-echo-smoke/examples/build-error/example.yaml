@@ -1,0 +1,5 @@
+id: build-error
+name: Build error
+expected_verdict: BUILD_ERROR
+recommended_mode: dry-run
+description: Contains a deliberate synthesis marker and syntax error so the build stage fails.

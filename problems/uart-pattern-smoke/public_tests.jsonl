@@ -1,0 +1,5 @@
+{"name": "pattern digits", "send": "12345", "expect": "12345", "timeout_ms": 1000, "retries": 1}
+{"name": "pattern symbols", "send": "fpga-2026", "expect": "fpga-2026", "timeout_ms": 1000, "retries": 2}
+{"name": "new case", "send": "ping", "expect": "ping", "timeout_ms": 1000, "retries": 1}
+{"name": "WA", "send": "ping", "expect": "pong", "timeout_ms": 10000, "retries": 1}
+{"name": "new case", "send": "ping", "expect": "ping", "timeout_ms": 1000, "retries": 1}

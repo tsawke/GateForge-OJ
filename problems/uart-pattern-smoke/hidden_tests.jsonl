@@ -1,0 +1,1 @@
+{"name": "pattern hidden", "send": "gateforge-batch", "expect": "gateforge-batch", "timeout_ms": 1000, "retries": 1}

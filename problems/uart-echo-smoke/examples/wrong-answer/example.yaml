@@ -1,0 +1,5 @@
+id: wrong-answer
+name: Wrong answer
+expected_verdict: WRONG_ANSWER
+recommended_mode: dry-run
+description: Uses the dry-run marker to simulate a board response that is present but incorrect.

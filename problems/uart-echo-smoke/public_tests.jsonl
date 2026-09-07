@@ -1,0 +1,2 @@
+{"name": "echo ping", "send": "ping", "expect": "ping", "timeout_ms": 1000, "retries": 1}
+{"name": "echo gateforge", "send": "gateforge", "expect": "gateforge", "timeout_ms": 1000, "retries": 1}

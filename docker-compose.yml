@@ -1,0 +1,23 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: gateforge
+      POSTGRES_USER: gateforge
+      POSTGRES_PASSWORD: ${GATEFORGE_DB_PASSWORD:?Set GATEFORGE_DB_PASSWORD}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - gateforge-postgres:/var/lib/postgresql/data
+
+  redis:
+    image: redis:7
+    ports:
+      - "127.0.0.1:6379:6379"
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes:
+      - gateforge-redis:/data
+
+volumes:
+  gateforge-postgres:
+  gateforge-redis:

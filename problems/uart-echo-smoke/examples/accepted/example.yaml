@@ -1,0 +1,5 @@
+id: accepted
+name: Accepted echo
+expected_verdict: ACCEPTED
+recommended_mode: dry-run
+description: Echoes the USB-UART line through the FPGA and can also be used for real mode after switching the mode toggle.

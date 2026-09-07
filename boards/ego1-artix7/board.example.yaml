@@ -1,0 +1,21 @@
+id: ego1-artix7
+name: Artix-7 EGO-1
+fpga_part: xc7a35tcsg324-1
+xdc_path: constraints.xdc
+top_module_default: uart_echo_top
+
+vivado:
+  executable: vivado
+  hw_server_url: localhost:3121
+
+uart:
+  baudrate: 115200
+
+devices:
+  - id: ego1-lab-01
+    profile: ego1-artix7
+    hw_server_url: localhost:3121
+    jtag_filter: EXAMPLE_TARGET
+    uart_port: COM3
+    baudrate: 115200
+    power_relay_id:
